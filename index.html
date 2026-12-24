@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#081b19">
+<title>My Blessing ✨</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+:root{--cream:#fff4df;--gold:#f6d58b;--red:#b9474b;--green:#163d36}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#081b19;color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.flake{position:absolute;top:-15px;color:#fff8e9;opacity:.8;animation:fall linear infinite;text-shadow:0 0 8px #fff}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(360deg)}}
+.glow{position:fixed;width:65vw;height:65vw;max-width:700px;max-height:700px;border-radius:50%;filter:blur(100px);opacity:.17;pointer-events:none}
+.g1{background:#c34d54;top:-35vw;left:-20vw}.g2{background:#d8ae57;right:-30vw;bottom:-40vw}
+main{position:relative;z-index:1}
+section{min-height:100svh;padding:80px 22px;display:flex;align-items:center;justify-content:center;text-align:center}
+.hero{flex-direction:column;gap:18px}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:10px;color:var(--gold)}
+h1,h2,.script{font-family:'Cormorant Garamond',serif;font-weight:500}
+h1{font-size:clamp(58px,13vw,112px);line-height:.88;margin:12px 0;color:var(--cream);text-shadow:0 0 35px #f4d58b30}
+h1 span{display:block;color:var(--gold);font-style:italic}
+.sub{max-width:430px;line-height:1.8;color:#d9d4c4;font-size:14px}
+button{border:1px solid #e8c982a8;color:#1b2922;background:linear-gradient(135deg,#f8e5b6,#d9ae63);border-radius:999px;padding:15px 25px;font:600 12px 'DM Sans';letter-spacing:.08em;cursor:pointer;box-shadow:0 8px 30px #d7b46b25;transition:.25s}
+button:hover{transform:translateY(-3px);box-shadow:0 12px 36px #d7b46b45}
+.tree-wrap{height:260px;width:220px;position:relative;margin:10px auto 0}
+.tree{position:absolute;left:50%;transform:translateX(-50%);width:0;height:0;border-left:105px solid transparent;border-right:105px solid transparent;border-bottom:220px solid #1c5949;filter:drop-shadow(0 15px 20px #0005)}
+.tree:before{content:"";position:absolute;left:-82px;top:55px;border-left:82px solid transparent;border-right:82px solid transparent;border-bottom:170px solid #28715a}
+.tree:after{content:"";position:absolute;left:-58px;top:112px;border-left:58px solid transparent;border-right:58px solid transparent;border-bottom:120px solid #328568}
+.star{position:absolute;z-index:2;top:-22px;left:calc(50% - 13px);font-size:30px;color:var(--gold);filter:drop-shadow(0 0 12px #f6d58b)}
+.trunk{position:absolute;z-index:-1;top:205px;left:calc(50% - 13px);width:26px;height:43px;background:#79503a}
+.orb{position:absolute;z-index:3;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 13px #ffe7a1;animation:twinkle 1.8s ease-in-out infinite alternate}
+.orb:nth-of-type(1){top:75px;left:75px}.orb:nth-of-type(2){top:125px;left:140px;animation-delay:.5s}.orb:nth-of-type(3){top:165px;left:91px;animation-delay:1s}.orb:nth-of-type(4){top:105px;left:105px;animation-delay:.8s}
+@keyframes twinkle{to{opacity:.35;transform:scale(.65)}}
+.panel{width:min(620px,100%);padding:clamp(28px,7vw,54px);border:1px solid #e8ca8340;border-radius:28px;background:linear-gradient(145deg,#ffffff0d,#ffffff04);box-shadow:0 25px 90px #0003;backdrop-filter:blur(8px)}
+h2{font-size:clamp(38px,8vw,62px);line-height:1;margin:10px 0 20px}
+.copy{color:#e5ddcb;line-height:1.9;font-size:14px}
+.gift{font-size:76px;display:inline-block;cursor:pointer;filter:drop-shadow(0 12px 20px #0005);animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(3deg)}}
+.hidden{display:none}
+.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:25px}
+.reason{padding:16px 12px;border:1px solid #e8ca8340;border-radius:15px;background:#ffffff08;color:#f4e8cf;font-family:'Cormorant Garamond';font-size:19px;cursor:pointer;transition:.2s}
+.reason:hover{background:#e8ca8318;transform:translateY(-2px)}
+#reasonText{min-height:56px;margin-top:20px;color:var(--gold);font-family:'Cormorant Garamond';font-size:25px}
+.letter{text-align:left}
+.letter p{font-family:'Cormorant Garamond';font-size:21px;line-height:1.65;color:#f0e5d0}
+.sign{font-family:'Cormorant Garamond';font-size:25px;color:var(--gold);margin-top:30px}
+footer{padding:30px;text-align:center;color:#a9a18f;font-size:10px;letter-spacing:.18em}
+@media(max-width:480px){.reasons{grid-template-columns:1fr}.tree-wrap{transform:scale(.9);margin-top:0}section{padding:65px 18px}}
+</style>
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div><div id="snow"></div>
+<main>
+<section class="hero">
+  <div class="eyebrow">A little Christmas surprise</div>
+  <div class="tree-wrap"><div class="star">✦</div><div class="tree"></div><div class="trunk"></div><i class="orb"></i><i class="orb"></i><i class="orb"></i><i class="orb"></i></div>
+  <h1>My <span>Blessing</span></h1>
+  <p class="sub">Some people make ordinary days feel a little more magical. This little corner of the internet is just for you.</p>
+  <button onclick="document.querySelector('#gift').scrollIntoView({behavior:'smooth'})">OPEN YOUR SURPRISE&nbsp; ↓</button>
+</section>
+<section id="gift">
+ <div class="panel">
+  <div class="eyebrow">Just for you</div>
+  <h2>One little gift...</h2>
+  <p class="copy">Tap the present. I tucked a few words inside.</p>
+  <div class="gift" id="giftIcon" role="button" tabindex="0" aria-label="Open gift">🎁</div>
+  <div id="giftMessage" class="hidden">
+   <h2 style="color:var(--gold)">A reminder ✨</h2>
+   <p class="copy">You are appreciated more than these few lines could ever explain. I hope your Christmas is full of warmth, laughter, tiny surprises, and reasons to smile.</p>
+   <button onclick="document.querySelector('#stars').scrollIntoView({behavior:'smooth'})">A FEW MORE THINGS</button>
+  </div>
+ </div>
+</section>
+<section id="stars">
+ <div class="panel">
+  <div class="eyebrow">A tiny constellation of thoughts</div>
+  <h2>Little things I adore</h2>
+  <p class="copy">Pick a star. Each one has a little message for you.</p>
+  <div class="reasons">
+   <button class="reason" data-msg="Your presence can make a regular day feel special.">✦ A little magic</button>
+   <button class="reason" data-msg="I hope you never forget how much good you bring into the world.">✦ Your kindness</button>
+   <button class="reason" data-msg="Your smile deserves a thousand happy moments.">✦ Your smile</button>
+   <button class="reason" data-msg="Even the smallest moments become memories worth keeping.">✦ Our moments</button>
+  </div>
+  <div id="reasonText" aria-live="polite">Choose a star above ✨</div>
+  <button onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">READ YOUR LETTER</button>
+ </div>
+</section>
+<section id="letter">
+ <div class="panel letter">
+  <div class="eyebrow">A Christmas note</div>
+  <h2>For you, Purva.</h2>
+  <p>Hey,</p>
+  <p>Merry Christmas to my blessing. ❤️</p>
+  <p>I wanted to make you something that feels a little different from an ordinary message. So here's a tiny world made of winter lights, stars, and a few words I hope you'll keep.</p>
+  <p>Thank you for being you, for the laughs, the little moments, and for making life feel brighter in your own way. I hope the coming days bring you peace, happiness, and all the beautiful things you deserve.</p>
+  <p>And whenever you come across this page, remember: someone is cheering for you, today and always.</p>
+  <div class="sign">Yours,<br><strong>Idiot ❤️</strong></div>
+ </div>
+</section>
+<section>
+ <div class="panel">
+  <div class="eyebrow">Until the next little moment</div>
+  <h2>Have the loveliest Christmas.</h2>
+  <p class="copy">May your days sparkle a little brighter, and may you always find a reason to smile. 🎄</p>
+  <div style="font-size:35px;margin:22px">✧ ❄ ✧</div>
+  <button onclick="window.scrollTo({top:0,behavior:'smooth'})">REPLAY THE MAGIC ↑</button>
+ </div>
+</section>
+</main>
+<footer>MADE WITH A LITTLE CHRISTMAS MAGIC · 2026</footer>
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<55;i++){const f=document.createElement('span');f.className='flake';f.textContent=Math.random()>.5?'❄':'·';f.style.left=Math.random()*100+'%';f.style.fontSize=(8+Math.random()*13)+'px';f.style.animationDuration=(7+Math.random()*12)+'s';f.style.animationDelay=(-Math.random()*18)+'s';f.style.setProperty('--drift',(Math.random()*120-60)+'px');snow.appendChild(f)}
+function openGift(){document.getElementById('giftIcon').classList.add('hidden');document.getElementById('giftMessage').classList.remove('hidden')}
+document.getElementById('giftIcon').addEventListener('click',openGift);
+document.getElementById('giftIcon').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});
+document.querySelectorAll('.reason').forEach(b=>b.addEventListener('click',()=>{document.getElementById('reasonText').textContent=b.dataset.msg}));
+</script>
+</body>
+</html>
