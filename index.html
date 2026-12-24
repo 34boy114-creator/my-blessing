@@ -2,124 +2,109 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#081b19">
-<title>My Blessing ✨</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Purva ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
-:root{--cream:#fff4df;--gold:#f6d58b;--red:#b9474b;--green:#163d36}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#081b19;color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
-#snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
-.flake{position:absolute;top:-15px;color:#fff8e9;opacity:.8;animation:fall linear infinite;text-shadow:0 0 8px #fff}
-@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(360deg)}}
-.glow{position:fixed;width:65vw;height:65vw;max-width:700px;max-height:700px;border-radius:50%;filter:blur(100px);opacity:.17;pointer-events:none}
-.g1{background:#c34d54;top:-35vw;left:-20vw}.g2{background:#d8ae57;right:-30vw;bottom:-40vw}
-main{position:relative;z-index:1}
-section{min-height:100svh;padding:80px 22px;display:flex;align-items:center;justify-content:center;text-align:center}
-.hero{flex-direction:column;gap:18px}
-.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:10px;color:var(--gold)}
-h1,h2,.script{font-family:'Cormorant Garamond',serif;font-weight:500}
-h1{font-size:clamp(58px,13vw,112px);line-height:.88;margin:12px 0;color:var(--cream);text-shadow:0 0 35px #f4d58b30}
-h1 span{display:block;color:var(--gold);font-style:italic}
-.sub{max-width:430px;line-height:1.8;color:#d9d4c4;font-size:14px}
-button{border:1px solid #e8c982a8;color:#1b2922;background:linear-gradient(135deg,#f8e5b6,#d9ae63);border-radius:999px;padding:15px 25px;font:600 12px 'DM Sans';letter-spacing:.08em;cursor:pointer;box-shadow:0 8px 30px #d7b46b25;transition:.25s}
-button:hover{transform:translateY(-3px);box-shadow:0 12px 36px #d7b46b45}
-.tree-wrap{height:260px;width:220px;position:relative;margin:10px auto 0}
-.tree{position:absolute;left:50%;transform:translateX(-50%);width:0;height:0;border-left:105px solid transparent;border-right:105px solid transparent;border-bottom:220px solid #1c5949;filter:drop-shadow(0 15px 20px #0005)}
-.tree:before{content:"";position:absolute;left:-82px;top:55px;border-left:82px solid transparent;border-right:82px solid transparent;border-bottom:170px solid #28715a}
-.tree:after{content:"";position:absolute;left:-58px;top:112px;border-left:58px solid transparent;border-right:58px solid transparent;border-bottom:120px solid #328568}
-.star{position:absolute;z-index:2;top:-22px;left:calc(50% - 13px);font-size:30px;color:var(--gold);filter:drop-shadow(0 0 12px #f6d58b)}
-.trunk{position:absolute;z-index:-1;top:205px;left:calc(50% - 13px);width:26px;height:43px;background:#79503a}
-.orb{position:absolute;z-index:3;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 13px #ffe7a1;animation:twinkle 1.8s ease-in-out infinite alternate}
-.orb:nth-of-type(1){top:75px;left:75px}.orb:nth-of-type(2){top:125px;left:140px;animation-delay:.5s}.orb:nth-of-type(3){top:165px;left:91px;animation-delay:1s}.orb:nth-of-type(4){top:105px;left:105px;animation-delay:.8s}
-@keyframes twinkle{to{opacity:.35;transform:scale(.65)}}
-.panel{width:min(620px,100%);padding:clamp(28px,7vw,54px);border:1px solid #e8ca8340;border-radius:28px;background:linear-gradient(145deg,#ffffff0d,#ffffff04);box-shadow:0 25px 90px #0003;backdrop-filter:blur(8px)}
-h2{font-size:clamp(38px,8vw,62px);line-height:1;margin:10px 0 20px}
-.copy{color:#e5ddcb;line-height:1.9;font-size:14px}
-.gift{font-size:76px;display:inline-block;cursor:pointer;filter:drop-shadow(0 12px 20px #0005);animation:bob 2s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-12px) rotate(3deg)}}
-.hidden{display:none}
-.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:25px}
-.reason{padding:16px 12px;border:1px solid #e8ca8340;border-radius:15px;background:#ffffff08;color:#f4e8cf;font-family:'Cormorant Garamond';font-size:19px;cursor:pointer;transition:.2s}
-.reason:hover{background:#e8ca8318;transform:translateY(-2px)}
-#reasonText{min-height:56px;margin-top:20px;color:var(--gold);font-family:'Cormorant Garamond';font-size:25px}
-.letter{text-align:left}
-.letter p{font-family:'Cormorant Garamond';font-size:21px;line-height:1.65;color:#f0e5d0}
-.sign{font-family:'Cormorant Garamond';font-size:25px;color:var(--gold);margin-top:30px}
-footer{padding:30px;text-align:center;color:#a9a18f;font-size:10px;letter-spacing:.18em}
-@media(max-width:480px){.reasons{grid-template-columns:1fr}.tree-wrap{transform:scale(.9);margin-top:0}section{padding:65px 18px}}
+body{margin:0;background:linear-gradient(#0b0d2a,#2a1440 45%,#4a1736) fixed;color:#fbeee6;font:18px/1.7 Fraunces,serif;text-align:center;overflow-x:hidden}
+body.locked{overflow:hidden}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:5}
+section{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:60px 20px}
+h1,h2,.hand{font-family:Caveat,cursive;font-weight:700;line-height:1.15;color:#ffd58a;margin:10px 0}
+h1{font-size:clamp(56px,16vw,120px)}h2{font-size:42px}.hand{font-size:29px;max-width:520px}
+button{font:inherit;cursor:pointer;border:0;border-radius:40px;padding:11px 26px;background:#ffd58a;color:#35122c;margin:14px}
+#cover{position:fixed;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#0b0d2a;transition:opacity 1s .7s,visibility 0s 1.7s}
+#env{position:relative;width:280px;height:180px;background:#e9c9b4;border-radius:8px;perspective:700px;padding:0;margin:30px}
+#env i{position:absolute;inset:0 0 auto;height:105px;background:#d9a993;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:.8s}
+#env b{position:absolute;top:75px;left:112px;width:56px;height:56px;border-radius:50%;background:#a8243f;color:#fff;line-height:56px;font-size:28px;transition:.4s}
+.open #env i{transform:rotateX(180deg)}.open #env b{opacity:0}.open#cover{opacity:0;visibility:hidden}
+svg{width:min(440px,100%);overflow:visible}
+line{stroke:#ffd58a;stroke-width:.18;opacity:0;transition:1s}line.on{opacity:.8}
+g{cursor:pointer}circle{fill:#3b2352;stroke:#ffd58a;stroke-width:.2;transition:.4s}
+g text{fill:#ffd58a;font-size:2px;text-anchor:middle;pointer-events:none}
+g.on circle{fill:#ffd58a;filter:drop-shadow(0 0 1.5px #ffd58a)}g.on text{fill:#35122c}
+#msg{min-height:150px;max-width:420px}
+.paper{background:#fbf0df;color:#3b2030;max-width:560px;padding:34px 26px;border-radius:6px;text-align:left;box-shadow:0 20px 60px #0008;transform:rotate(-1deg)}
+.paper p,.paper h2{font-family:Caveat,cursive;font-size:27px;line-height:1.45;color:#3b2030}
+.paper h2{font-size:40px}
+.fade{opacity:0;transform:translateY(14px);transition:1.2s}.fade.on{opacity:1;transform:none}
 </style>
 </head>
-<body>
-<div class="glow g1"></div><div class="glow g2"></div><div id="snow"></div>
-<main>
-<section class="hero">
-  <div class="eyebrow">A little Christmas surprise</div>
-  <div class="tree-wrap"><div class="star">✦</div><div class="tree"></div><div class="trunk"></div><i class="orb"></i><i class="orb"></i><i class="orb"></i><i class="orb"></i></div>
-  <h1>My <span>Blessing</span></h1>
-  <p class="sub">Some people make ordinary days feel a little more magical. This little corner of the internet is just for you.</p>
-  <button onclick="document.querySelector('#gift').scrollIntoView({behavior:'smooth'})">OPEN YOUR SURPRISE&nbsp; ↓</button>
-</section>
-<section id="gift">
- <div class="panel">
-  <div class="eyebrow">Just for you</div>
-  <h2>One little gift...</h2>
-  <p class="copy">Tap the present. I tucked a few words inside.</p>
-  <div class="gift" id="giftIcon" role="button" tabindex="0" aria-label="Open gift">🎁</div>
-  <div id="giftMessage" class="hidden">
-   <h2 style="color:var(--gold)">A reminder ✨</h2>
-   <p class="copy">You are appreciated more than these few lines could ever explain. I hope your Christmas is full of warmth, laughter, tiny surprises, and reasons to smile.</p>
-   <button onclick="document.querySelector('#stars').scrollIntoView({behavior:'smooth'})">A FEW MORE THINGS</button>
-  </div>
- </div>
-</section>
-<section id="stars">
- <div class="panel">
-  <div class="eyebrow">A tiny constellation of thoughts</div>
-  <h2>Little things I adore</h2>
-  <p class="copy">Pick a star. Each one has a little message for you.</p>
-  <div class="reasons">
-   <button class="reason" data-msg="Your presence can make a regular day feel special.">✦ A little magic</button>
-   <button class="reason" data-msg="I hope you never forget how much good you bring into the world.">✦ Your kindness</button>
-   <button class="reason" data-msg="Your smile deserves a thousand happy moments.">✦ Your smile</button>
-   <button class="reason" data-msg="Even the smallest moments become memories worth keeping.">✦ Our moments</button>
-  </div>
-  <div id="reasonText" aria-live="polite">Choose a star above ✨</div>
-  <button onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">READ YOUR LETTER</button>
- </div>
-</section>
-<section id="letter">
- <div class="panel letter">
-  <div class="eyebrow">A Christmas note</div>
-  <h2>For you, Purva.</h2>
-  <p>Hey,</p>
-  <p>Merry Christmas to my blessing. ❤️</p>
-  <p>I wanted to make you something that feels a little different from an ordinary message. So here's a tiny world made of winter lights, stars, and a few words I hope you'll keep.</p>
-  <p>Thank you for being you, for the laughs, the little moments, and for making life feel brighter in your own way. I hope the coming days bring you peace, happiness, and all the beautiful things you deserve.</p>
-  <p>And whenever you come across this page, remember: someone is cheering for you, today and always.</p>
-  <div class="sign">Yours,<br><strong>Idiot ❤️</strong></div>
- </div>
+<body class="locked">
+<canvas></canvas>
+<div id="cover">
+  <div class="hand">A letter has arrived for Purva</div>
+  <button id="env" aria-label="Open the envelope"><i></i><b>♥</b></button>
+  <div>Tap to open</div>
+</div>
+<section>
+  <h1>My Blessing</h1>
+  <p class="hand">Merry Christmas. I made you a little sky.</p>
+  <p>Play our song, then keep scrolling 🎵</p>
+  <iframe src="https://www.youtube.com/embed/gset79KMmt0?playsinline=1" title="Sia - Snowman" style="width:min(440px,100%);aspect-ratio:16/9;border:0;border-radius:14px" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <p><a href="https://www.youtube.com/watch?v=gset79KMmt0" target="_blank" rel="noopener" style="color:#ffd58a">▶ Player not loading? Play Snowman on YouTube</a></p>
+  <p>Scroll down ↓</p>
 </section>
 <section>
- <div class="panel">
-  <div class="eyebrow">Until the next little moment</div>
-  <h2>Have the loveliest Christmas.</h2>
-  <p class="copy">May your days sparkle a little brighter, and may you always find a reason to smile. 🎄</p>
-  <div style="font-size:35px;margin:22px">✧ ❄ ✧</div>
-  <button onclick="window.scrollTo({top:0,behavior:'smooth'})">REPLAY THE MAGIC ↑</button>
- </div>
+  <h2>10 little reasons</h2>
+  <p>Light all ten stars to see what they make.</p>
+  <svg viewBox="-19 -15 38 35"></svg>
+  <div id="msg" aria-live="polite"><p>Tap any star ✨</p></div>
+  <p class="hand fade" id="done">And if I had to choose all over again, I'd still choose you. Merry Christmas, my blessing. ❤️</p>
 </section>
-</main>
-<footer>MADE WITH A LITTLE CHRISTMAS MAGIC · 2026</footer>
+<section>
+  <div class="paper">
+    <h2 class="fade">For you, Purva.</h2>
+    <p class="fade">First of all, I love you. I feel so blessed to have you in my life.</p>
+    <p class="fade">I can't imagine my days without you. I want you in my everyday moments, through every morning and every night.</p>
+    <p class="fade">Yes, you're far away, but in my heart, you're the closest person to me.</p>
+    <p class="fade">Promise me, babe, that we'll never let go of each other's hands.</p>
+    <p class="fade">I know I have hundreds of flaws, but you still accepted me. And for that, thank you, babe. Thank you for accepting me just the way I am.</p>
+    <p class="fade">I always wondered what it would be like to have a girlfriend, but I never knew I'd find someone like you. And honestly, I'm so happy that it's you.</p>
+    <p class="fade">Yours,<br>Idiot ❤️</p>
+  </div>
+</section>
+<section>
+  <h2>One last thing, my blessing...</h2>
+  <p class="hand">"I don't need a reason to love you. I love you just the way you are. Every little thing that makes you YOU. ❤️"</p>
+  <button id="burst">Tap for your surprise ❤️</button>
+  <p class="hand">Merry Christmas, my blessing.<br>Yours, Idiot ❤️</p>
+</section>
 <script>
-const snow=document.getElementById('snow');
-for(let i=0;i<55;i++){const f=document.createElement('span');f.className='flake';f.textContent=Math.random()>.5?'❄':'·';f.style.left=Math.random()*100+'%';f.style.fontSize=(8+Math.random()*13)+'px';f.style.animationDuration=(7+Math.random()*12)+'s';f.style.animationDelay=(-Math.random()*18)+'s';f.style.setProperty('--drift',(Math.random()*120-60)+'px');snow.appendChild(f)}
-function openGift(){document.getElementById('giftIcon').classList.add('hidden');document.getElementById('giftMessage').classList.remove('hidden')}
-document.getElementById('giftIcon').addEventListener('click',openGift);
-document.getElementById('giftIcon').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});
-document.querySelectorAll('.reason').forEach(b=>b.addEventListener('click',()=>{document.getElementById('reasonText').textContent=b.dataset.msg}));
+const $=s=>document.querySelector(s);
+const R=[["Your smile","Even from miles away, the thought of your smile makes my day better."],["Your presence","You make my ordinary days feel special."],["Your acceptance","Thank you for accepting this idiot with all his flaws."],["Our bond","Distance can separate places, but it can't change what you mean to me."],["Your kindness","The little things you do mean more than you know."],["My favourite person","You're the person I want to share my random little moments with."],["Our conversations","Even the smallest chats become memories I love."],["Mornings and nights","You're who I want to begin my day with and end it with."],["Our promise","Holding on to each other, no matter how far, is my favourite promise."],["Just you","Out of everyone, I'm so happy that it's you."]];
+$('#env').onclick=()=>{$('#cover').classList.add('open');document.body.classList.remove('locked')};
+
+// heart constellation
+const svg=$('svg'),NS='http://www.w3.org/2000/svg';
+const P=R.map((_,i)=>{const t=i/10*2*Math.PI;return[16*Math.sin(t)**3,-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))]});
+const add=(tag,a,to=svg)=>{const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);to.appendChild(e);return e};
+const lit=new Set();
+const L=P.map((p,i)=>{const q=P[(i+1)%10];return add('line',{x1:p[0],y1:p[1],x2:q[0],y2:q[1]})});
+P.forEach(([x,y],i)=>{
+  const g=add('g',{tabindex:0,role:'button','aria-label':R[i][0]});
+  add('circle',{cx:x,cy:y,r:2.4},g);add('text',{x,y:y+.7},g).textContent=i+1;
+  g.onclick=()=>{g.classList.add('on');lit.add(i);
+    $('#msg').innerHTML=`<p class="hand">${R[i][0]}</p><p>${R[i][1]}</p>`;
+    L.forEach((l,j)=>l.classList.toggle('on',lit.has(j)&&lit.has((j+1)%10)));
+    if(lit.size==10&&!$('#done').classList.contains('on')){$('#done').classList.add('on');burst()}};
+  g.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();g.onclick()}};
+});
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.8});
+document.querySelectorAll('.paper .fade').forEach(e=>io.observe(e));
+
+// snow and heart fireworks
+const c=$('canvas'),x=c.getContext('2d');let W,H,hearts=[];
+const size=()=>{W=c.width=innerWidth;H=c.height=innerHeight};size();onresize=size;
+const snow=Array.from({length:90},()=>({x:Math.random(),y:Math.random(),r:Math.random()*2+.5}));
+function burst(){for(let i=0;i<80;i++){const a=Math.random()*7,v=2+Math.random()*6;hearts.push({x:W/2,y:H/2,dx:Math.cos(a)*v,dy:Math.sin(a)*v-3,life:1})}}
+$('#burst').onclick=burst;
+(function draw(){x.clearRect(0,0,W,H);x.fillStyle='#fff9';
+  snow.forEach(s=>{s.y=(s.y+s.r/2500)%1;x.beginPath();x.arc(s.x*W,s.y*H,s.r,0,7);x.fill()});
+  hearts=hearts.filter(h=>h.life>0);x.font='22px serif';
+  hearts.forEach(h=>{h.x+=h.dx;h.y+=h.dy;h.dy+=.12;h.life-=.01;x.globalAlpha=Math.max(h.life,0);x.fillStyle='#ff6f91';x.fillText('♥',h.x,h.y)});
+  x.globalAlpha=1;requestAnimationFrame(draw)})();
 </script>
 </body>
 </html>
